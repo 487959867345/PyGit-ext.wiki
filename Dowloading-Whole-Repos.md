@@ -1,8 +1,8 @@
-* pygit-ext implements this in a way similar to downloading individual files
+*pygit-ext implements this in a way similar to downloading individual files
 
-** Here is some example code
+**Here is some example code
 
-*** `gitext.Download.download_repo('mytoken','username/PyGix-ext','dir_path',['.py'])`
+***```gitext.Download.download_repo('mytoken','username/PyGix-ext','dir_path',['.py'])```
 
 mytoken is equal to your GitHub personal access token or PAT for short.
 
