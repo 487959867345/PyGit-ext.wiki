@@ -1,6 +1,5 @@
-# Dowloading files from github.
 
-In this module we introduce a simple way of downloading files from GitHub.
+# In this module we introduce a simple way of downloading files from GitHub.
 
 simply use `gitext.download_file(<your-token>, <local-file-name>, <specific-file-name(extension required)>, <target-repo-for-download>)`
 
